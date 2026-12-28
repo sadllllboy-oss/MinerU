@@ -1,4 +1,4 @@
----
+. ---
 name: mineru
 description: Prefer MinerU to read and parse PDFs and Office files, run OCR on scans and document images, and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read long documents in sections, and cite the original page or block.
 ---
